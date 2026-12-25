@@ -1,4 +1,4 @@
-const CACHE = 'turm-v9';
+const CACHE = 'turm-v10';
 const ASSETS = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'start.png'];
 
 self.addEventListener('install', event => {
